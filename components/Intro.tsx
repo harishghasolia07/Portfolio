@@ -1,0 +1,23 @@
+import Image from "next/image";
+
+export default function Intro() {
+  return (
+    <div className="w-full flex flex-col-reverse lg:flex-row gap-14 justify-between items-center -z-10">
+      <div className="flex flex-col gap-2 w-full lg:w-4/5">
+        <h1 className="text-4xl font-bold mb-4">Hi! I&apos;m Harish.</h1>
+        <p className="text-base text-gray-800 dark:text-gray-300">
+          I&apos;m a Full Stack Developer with hands-on experience building responsive and scalable web applications using React.js, Next.js, Node.js, and MongoDB. I&apos;m proficient in designing UI components, integrating REST APIs, and optimizing for performance. I enjoy collaborating to deploy full-stack solutions that align perfectly with user needs.
+        </p>
+      </div>
+      <div className="flex items-center justify-center md:mb-0">
+        <Image
+          src="/images/Profile-pic.jpeg"
+          alt="Harish"
+          width={160}
+          height={160}
+          className="border-2 border-gray-100 rounded-full object-cover"
+        />
+      </div>
+    </div>
+  );
+}
