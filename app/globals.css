@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* @layer base {
+  body {
+    @apply text-justify;
+  }
+} */
+
 @layer utilities {
   .fade-bottom {
     background: linear-gradient(to bottom, transparent 90%, black 100%);

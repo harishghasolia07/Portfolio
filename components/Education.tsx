@@ -13,9 +13,8 @@ const EducationData: EducationItem[] = [
   {
     startDate: "2021",
     endDate: "2025",
-    collegeName: "Maharaja Agrasen Institute of Technology",
-    courseName: "BTech (AI&DS)",
-    address: "New Delhi | 8.7 CGPA",
+    courseName: "BTech in Artificial Intelligence & Data Science (AI&DS)",
+    address: "Maharaja Agrasen Institute of Technology | 8.7 CGPA | New Delhi",
   },
 ];
 
@@ -36,7 +35,7 @@ const Education: React.FC = () => {
               {item.startDate} - {item.endDate || "Present"}
             </time>
             <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-              {item.courseName} at {item.collegeName || item.schoolName}
+              {item.courseName} {item.collegeName || item.schoolName}
             </h3>
             <p className="text-sm text-gray-500 dark:text-gray-400">
               {item.address}

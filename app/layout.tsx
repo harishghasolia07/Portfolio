@@ -17,6 +17,11 @@ const geistMono = localFont({
 export const metadata: Metadata = {
   title: "Harish Ghasolia",
   description: "Harish Ghasolia's personal portfolio",
+  icons: {
+    icon: "/images/Profile-pic.jpeg",
+    shortcut: "/images/Profile-pic.jpeg",
+    apple: "/images/Profile-pic.jpeg",
+  },
 };
 
 export default function RootLayout({
