@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Intro() {
   return (
-    <div className="w-full flex flex-col-reverse lg:flex-row gap-14 justify-between items-center -z-10">
+    <div className="w-full flex flex-col-reverse lg:flex-row gap-14 justify-between items-center">
       <div className="flex flex-col gap-2 w-full lg:w-4/5">
         <h1 className="text-4xl font-bold mb-4">Hi! I&apos;m Harish.</h1>
         <p className="text-base text-gray-800 dark:text-gray-300">
@@ -10,13 +10,15 @@ export default function Intro() {
         </p>
       </div>
       <div className="flex items-center justify-center md:mb-0">
-        <Image
-          src="/images/Profile-pic.jpeg"
-          alt="Harish"
-          width={160}
-          height={160}
-          className="border-2 border-gray-100 rounded-full object-cover"
-        />
+        <div className="group inline-block rounded-full overflow-hidden border-2 border-gray-100 cursor-pointer">
+          <Image
+            src="/images/Profile-pic.jpeg"
+            alt="Harish"
+            width={160}
+            height={160}
+            className="object-cover select-none transform-gpu transition-transform duration-500 ease-in-out group-hover:scale-125 origin-center"
+          />
+        </div>
       </div>
     </div>
   );
