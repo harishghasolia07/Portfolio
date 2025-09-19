@@ -8,6 +8,28 @@ import { ChevronDown, ChevronUp } from "lucide-react";
 
 const projectsData = [
   {
+    title: "DesignSight",
+    description:
+      "Built an AI-powered design feedback platform using Next.js and Google Gemini API, providing intelligent role-based analysis on design images. Implemented visual overlay system with precise coordinate positioning and threaded commenting. Added export functionality with Docker containerization for seamless deployment.",
+    link: "https://designsight.vercel.app/",
+    code: "https://github.com/harishghasolia07/Designsight",
+    previewImage: "/images/DesignSight.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "Google Gemini AI",
+      "Docker",
+      "Puppeteer",
+      "Tailwind CSS",
+      "Mongoose",
+      "JWT",
+      "Clerk Auth",
+      "Sharp",
+      "Zod"
+    ],
+  },
+  {
     title: "Creator Connect",
     description:
       "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
