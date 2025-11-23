@@ -4,7 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import React, { useState } from "react";
 import { Button } from "./ui/button";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, ExternalLink, Github } from "lucide-react";
+import { motion } from "framer-motion";
 
 const projectsData = [
   {
@@ -35,7 +36,7 @@ const projectsData = [
       "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
     link: "https://creator-connect-chi.vercel.app/",
     code: "https://github.com/harishghasolia07/CreatorConnect",
-    previewImage: "/images/creatorconnect-preview.png",
+    previewImage: "/images/creatorconnect-preview1.png",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -44,6 +45,28 @@ const projectsData = [
       "Tailwind CSS",
       "Zod",
       "TypeScript",
+    ],
+  },
+  {
+    title: "Careers Page Builder",
+    description:
+      "Full-stack SaaS platform for companies to create branded careers pages with drag-and-drop editor. Features role-based auth, real-time preview, job filtering, and optimized MongoDB queries for fast search across location, department, and job type.",
+    link: "https://careers-page-builder-two.vercel.app/",
+    code: "https://github.com/harishghasolia07/Careers-Page-Builder",
+    previewImage: "/images/CareersPageBuilder.png",
+    technologies: [
+      "Next.js 15",
+      "TypeScript",
+      "MongoDB Atlas",
+      "Clerk Auth",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "@dnd-kit",
+      "React Hook Form",
+      "Zod",
+      "Lucide React",
+      "Sonner",
+      "Vercel"
     ],
   },
   {
@@ -190,19 +213,23 @@ function Projects() {
       <h1 className="text-2xl font-bold">Projects</h1>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {projectsToShow.map((project, index) => (
-          <div
-            key={index}
-            className="flex flex-col border rounded-md dark:border-gray-700"
+          <motion.div
+            key={project.title}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: index * 0.1 }}
+            className="flex flex-col group border border-gray-200 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900/50 shadow-sm hover:shadow-2xl hover:shadow-gray-200/80 dark:hover:shadow-gray-900/50 transition-all duration-300 hover:-translate-y-2 overflow-hidden"
           >
             <Link href={project.link} target="_blank" rel="noopener noreferrer">
-              <div className="overflow-hidden rounded-t-md cursor-pointer">
+              <div className="overflow-hidden cursor-pointer relative">
                 <Image
                   src={project.previewImage}
                   alt={`${project.title} preview`}
                   width={600}
                   height={300}
-                  className="object-cover transition-transform duration-300 ease-in-out hover:scale-110"
+                  className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
             </Link>
             <div className="flex flex-col gap-3 p-4 grow">
@@ -229,7 +256,7 @@ function Projects() {
                 </Link>
               </div>
             </div>
-          </div>
+          </motion.div>
         ))}
       </div>
 

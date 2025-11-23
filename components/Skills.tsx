@@ -24,6 +24,7 @@ const skillsData = [
   "Firebase",
   "Git",
   "GitHub",
+  "OpenAI Agents",
   "Postman",
   "VS Code",
   "IntelliJ",
