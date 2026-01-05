@@ -34,14 +34,14 @@ export default function Intro() {
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5 }}
-          className="group inline-block rounded-full overflow-hidden border-2 border-gray-100 cursor-pointer"
+          className="group inline-block rounded-full overflow-hidden border-2 cursor-pointer w-60 h-60"
         >
           <Image
-            src="/images/Profile-pic.jpeg"
+            src="/images/Profile-pic.png"
             alt="Harish"
-            width={160}
-            height={160}
-            className="object-cover select-none transform-gpu transition-transform duration-500 ease-in-out group-hover:scale-125 origin-center"
+            width={320}
+            height={224}
+            className="object-cover object-[50%_10%] select-none transform-gpu transition-transform duration-500 ease-in-out group-hover:scale-125 origin-center w-full h-full"
           />
         </motion.div>
       </div>
