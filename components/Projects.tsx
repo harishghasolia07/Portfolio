@@ -9,6 +9,42 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
+    title: "Creator Connect",
+    description:
+      "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
+    link: "https://creator-connect-chi.vercel.app/",
+    code: "https://github.com/harishghasolia07/CreatorConnect",
+    previewImage: "/images/creatorconnect-preview1.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "Google Gemini AI",
+      "Tailwind CSS",
+      "Zod",
+      "TypeScript",
+    ],
+  },
+  {
+    title: "DocuMind",
+    description:
+      "Built a production-ready RAG application with secure multi-user authentication using Clerk. Implemented document processing with intelligent chunking, OpenAI embeddings, and semantic vector search via Supabase pgvector. Designed a modern ChatGPT-style interface allowing users to query private knowledge bases with automatic chat saving and strict data isolation.",
+    link: "https://docu-mind-mu.vercel.app/",
+    code: "https://github.com/harishghasolia07/DocuMind",
+    previewImage: "/images/DocuMind.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "Supabase",
+      "OpenAI API",
+      "Clerk Auth",
+      "Zod"
+    ],
+  },
+  {
     title: "DesignSight",
     description:
       "Built an AI-powered design feedback platform using Next.js and Google Gemini API, providing intelligent role-based analysis on design images. Implemented visual overlay system with precise coordinate positioning and threaded commenting. Added export functionality with Docker containerization for seamless deployment.",
@@ -28,23 +64,6 @@ const projectsData = [
       "Clerk Auth",
       "Sharp",
       "Zod"
-    ],
-  },
-  {
-    title: "Creator Connect",
-    description:
-      "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
-    link: "https://creator-connect-chi.vercel.app/",
-    code: "https://github.com/harishghasolia07/CreatorConnect",
-    previewImage: "/images/creatorconnect-preview1.png",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "MongoDB",
-      "Google Gemini AI",
-      "Tailwind CSS",
-      "Zod",
-      "TypeScript",
     ],
   },
   {
