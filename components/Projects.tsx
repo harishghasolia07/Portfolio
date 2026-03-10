@@ -9,24 +9,8 @@ import { motion } from "framer-motion";
 
 const projectsData = [
   {
-    title: "Creator Connect",
-    description:
-      "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
-    link: "https://creator-connect-chi.vercel.app/",
-    code: "https://github.com/harishghasolia07/CreatorConnect",
-    previewImage: "/images/creatorconnect-preview1.png",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "MongoDB",
-      "Google Gemini AI",
-      "Tailwind CSS",
-      "Zod",
-      "TypeScript",
-    ],
-  },
-  {
     title: "DocuMind",
+    timeline: "Jan 2026 - Mar 2026",
     description:
       "Built a production-ready RAG application with secure multi-user authentication using Clerk. Implemented document processing with intelligent chunking, OpenAI embeddings, and semantic vector search via Supabase pgvector. Designed a modern ChatGPT-style interface allowing users to query private knowledge bases with automatic chat saving and strict data isolation.",
     link: "https://docu-mind-mu.vercel.app/",
@@ -45,7 +29,26 @@ const projectsData = [
     ],
   },
   {
+    title: "Creator Connect",
+    timeline: "Jul 2025 - Sep 2025",
+    description:
+      "Built an AI matching platform using Next.js and Google Gemini, boosting match relevance by 80%. Designed a dual-layer algorithm combining rule-based logic and AI semantic analysis for high-accuracy results. Reduced API latency by 60% through optimized MongoDB queries and robust error handling.",
+    link: "https://creator-connect-chi.vercel.app/",
+    code: "https://github.com/harishghasolia07/CreatorConnect",
+    previewImage: "/images/creatorconnect-preview1.png",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "MongoDB",
+      "Google Gemini AI",
+      "Tailwind CSS",
+      "Zod",
+      "TypeScript",
+    ],
+  },
+  {
     title: "DesignSight",
+    timeline: "Sep 2025 - Nov 2025",
     description:
       "Built an AI-powered design feedback platform using Next.js and Google Gemini API, providing intelligent role-based analysis on design images. Implemented visual overlay system with precise coordinate positioning and threaded commenting. Added export functionality with Docker containerization for seamless deployment.",
     link: "https://designsight.vercel.app/",
@@ -68,6 +71,7 @@ const projectsData = [
   },
   {
     title: "Careers Page Builder",
+    timeline: "Oct 2025 - Nov 2025",
     description:
       "Full-stack SaaS platform for companies to create branded careers pages with drag-and-drop editor. Features role-based auth, real-time preview, job filtering, and optimized MongoDB queries for fast search across location, department, and job type.",
     link: "https://careers-page-builder-two.vercel.app/",
@@ -89,26 +93,8 @@ const projectsData = [
     ],
   },
   {
-    title: "Mystery Message",
-    description:
-      "Developed anonymous feedback platform with OTP authentication using Resend API and NextAuth. Integrated ChatGPT API to enhance UX with smart message suggestions. Improved UI interaction by 30% using Shadcn UI and React hooks.",
-    link: "https://mystery-message-sigma.vercel.app/",
-    code: "https://github.com/harishghasolia07/MystiMessage",
-    previewImage: "/images/mysterymessage-preview.png",
-    technologies: [
-      "Next.js",
-      "MongoDB",
-      "Tailwind CSS",
-      "ChatGPT API",
-      "Resend API",
-      "NextAuth",
-      "TypeScript",
-      "Zod",
-      "Shadcn UI",
-    ],
-  },
-  {
     title: "iVideo",
+    timeline: "March 2025 - Sep 2025",
     description: "Built an video or reels uploading and sharing platform using Next.js and Tailwind CSS. Implemented user authentication with NextAuth and optimized performance with server-side rendering.",
     link: "https://i-video-eight.vercel.app/",
     code: "https://github.com/harishghasolia07/iVideo",
@@ -128,7 +114,28 @@ const projectsData = [
     ],
   },
   {
+    title: "Mystery Message",
+    timeline: "Aug 2024 - Sep 2024",
+    description:
+      "Developed anonymous feedback platform with OTP authentication using Resend API and NextAuth. Integrated ChatGPT API to enhance UX with smart message suggestions. Improved UI interaction by 30% using Shadcn UI and React hooks.",
+    link: "https://mystery-message-sigma.vercel.app/",
+    code: "https://github.com/harishghasolia07/MystiMessage",
+    previewImage: "/images/mysterymessage-preview.png",
+    technologies: [
+      "Next.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "ChatGPT API",
+      "Resend API",
+      "NextAuth",
+      "TypeScript",
+      "Zod",
+      "Shadcn UI",
+    ],
+  },
+  {
     title: "Companion Matcher",
+    timeline: "Jan 2023 - Feb 2023",
     description:
       "Created a platform where people can connect with other persons who have similar interests using React and MongoDB.",
     link: "https://companion-matcher.vercel.app/",
@@ -147,6 +154,7 @@ const projectsData = [
   },
   {
     title: "FitMuscle",
+    timeline: "Nov 2022 - Dec 2022",
     description:
       "Developed a platform where users can get their personalized workout and diet plans by interacting with AI via voice. I have using Next.js and Convex. Integrated Google Gemini AI for personalized recommendations and Clerk for secure authentication.",
     link: "https://fit-muscle-swart.vercel.app/",
@@ -166,6 +174,7 @@ const projectsData = [
   },
   {
     title: "WealthWise",
+    timeline: "Sep 2022 - Oct 2022",
     description:
       "Built an platform where users can manage their finances, track expenses with a good looking dashboard where user can see their monthly income, expenses, net income and total transactions etc.",
     link: "https://wealth-wise-eta.vercel.app/",
@@ -186,6 +195,7 @@ const projectsData = [
   },
   {
     title: "Blog Nest",
+    timeline: "July 2022 - Aug 2022",
     description:
       "Developed a platform where user can post their blogs and can read other blogs. User can also like and comment on the others blogs.",
     link: "https://blog-app-1-iwjm.onrender.com/",
@@ -205,6 +215,7 @@ const projectsData = [
   },
   {
     title: "Notes Hub",
+    timeline: "May 2022 - June 2022",
     description:
       "Built a platform where students can upload their notes in pdf format and can share them with others also.",
     link: "#",
@@ -252,7 +263,14 @@ function Projects() {
               </div>
             </Link>
             <div className="flex flex-col gap-3 p-4 grow">
-              <h2 className="text-xl font-bold">{project.title}</h2>
+              <div className="flex justify-between items-start gap-2">
+                <h2 className="text-xl font-bold">{project.title}</h2>
+                {project.timeline && (
+                  <span className="text-xs font-medium px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-md whitespace-nowrap">
+                    {project.timeline}
+                  </span>
+                )}
+              </div>
               <p className="text-sm text-gray-500 dark:text-gray-400">
                 {project.description}
               </p>
