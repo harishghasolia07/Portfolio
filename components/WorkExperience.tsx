@@ -15,7 +15,7 @@ const workExperienceData: WorkExperienceItem[] = [
     startDate: "February 2025",
     endDate: "Present",
     companyName: "Snapmydesign",
-    jobTitle: "Full Stack Development Intern",
+    jobTitle: "Full Stack Developer",
     description: [
       "Developed and integrated AI-powered product photography tools using Next.js, Tailwind CSS, and TypeScript.",
       "Built features like AI Photoshoot, Try-On, and Cloth Extractor, video generation, enhancing user interaction and e-commerce capabilities.",
@@ -27,7 +27,7 @@ const workExperienceData: WorkExperienceItem[] = [
     startDate: "September 2024",
     endDate: "February 2025",
     companyName: "CvSwitch",
-    jobTitle: "Full Stack Development Intern",
+    jobTitle: "Full Stack Developer",
     description: [
       "Built and optimized resume creation, editing, and job-specific tailoring features using Next.js and Tailwind CSS.",
       "Integrated frontend with Python/Firebase APIs to enable smooth user interactions and data management.",
@@ -39,7 +39,7 @@ const workExperienceData: WorkExperienceItem[] = [
     startDate: "September 2024",
     endDate: "December 2024",
     companyName: "IIT Delhi",
-    jobTitle: "Frontend Development Intern",
+    jobTitle: "Frontend Developer",
     description: [
       "Developed reusable UI components in React.js for real-time eye-gaze and emotion-tracking system.",
       "Refactored code to reduce re-renders and improve performance by 15%.",
