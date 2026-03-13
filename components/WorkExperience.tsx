@@ -12,7 +12,7 @@ interface WorkExperienceItem {
 
 const workExperienceData: WorkExperienceItem[] = [
   {
-    startDate: "May 2025",
+    startDate: "February 2025",
     endDate: "Present",
     companyName: "Snapmydesign",
     jobTitle: "Full Stack Development Intern",
@@ -24,8 +24,8 @@ const workExperienceData: WorkExperienceItem[] = [
     ],
   },
   {
-    startDate: "February 2025",
-    endDate: "April 2025",
+    startDate: "September 2024",
+    endDate: "February 2025",
     companyName: "CvSwitch",
     jobTitle: "Full Stack Development Intern",
     description: [
