@@ -18,8 +18,10 @@ const skillsData = [
   "JWT",
   "OAuth",
   "NextAuth",
+  "Clerk Auth",
   "MongoDB",
   "Firebase",
+  "Supabase",
   "Firestore",
   "GCP",
   "Git",
@@ -31,11 +33,11 @@ const skillsData = [
   "Redux",
   "Zod",
   "bcrypt",
-  "OpenAI Agents",
+  "AI Agents",
   "RAG",
   "Google Gemini",
   "Vertex AI",
-  "AI model integrations",
+  "AI Model Integration",
 ];
 
 function Skills() {

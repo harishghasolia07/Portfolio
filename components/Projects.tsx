@@ -190,6 +190,7 @@ const projectsData = [
       "Radix UI",
       "React Hook Form",
       "Zod",
+      "Clerk Auth",
       "Next Themes",
     ],
   },
