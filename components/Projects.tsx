@@ -7,7 +7,30 @@ import { Button } from "./ui/button";
 import { ChevronDown, ChevronUp, ExternalLink, Github } from "lucide-react";
 import { motion } from "framer-motion";
 
-const projectsData = [
+export const projectsData = [
+  {
+    title: "CODConfirm AI",
+    timeline: "Mar 2026 - Apr 2026",
+    description:
+      "Built an AI-powered COD order confirmation platform for e-commerce teams, automating Hindi/Hinglish voice calls with Bolna AI to validate customer intent. Added secure multi-user access with Clerk and strict per-user data isolation across APIs and webhooks. Created a real-time ops dashboard with live polling, batch call triggering, and analytics for confirmation rates and estimated RTO savings.",
+    link: "https://order-confirmation-voice-agent.vercel.app/",
+    code: "https://github.com/harishghasolia07/Order-Confirmation-Voice-Agent",
+    previewImage: "/images/CODConfirmAI.png",
+    technologies: [
+      "Next.js 16",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "Clerk Auth",
+      "Bolna AI API",
+      "SWR",
+      "React Hook Form",
+      "Zod",
+      "shadcn/ui",
+      "Vercel"
+    ],
+  },
   {
     title: "DocuMind",
     timeline: "Jan 2026 - Mar 2026",
@@ -240,7 +263,7 @@ function Projects() {
   const projectsToShow = showAll ? projectsData : projectsData.slice(0, 4);
 
   return (
-    <div className="flex flex-col gap-4 w-full">
+    <div id="projects" className="flex flex-col gap-4 w-full">
       <h1 className="text-2xl font-bold">Projects</h1>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {projectsToShow.map((project, index) => (
